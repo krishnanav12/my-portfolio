@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krishna Kumawat | Digital Marketing Executive</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+line-height:1.6;
+color:#333;
+}
+
+header{
+background:#0f172a;
+color:white;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.hero{
+background:linear-gradient(135deg,#2563eb,#0ea5e9);
+color:white;
+padding:100px 10%;
+text-align:center;
+}
+
+.hero h1{
+font-size:3rem;
+}
+
+.hero p{
+margin:20px 0;
+font-size:1.2rem;
+}
+
+.btn{
+display:inline-block;
+background:white;
+color:#2563eb;
+padding:12px 25px;
+border-radius:5px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:70px 10%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:2rem;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+.card{
+background:#f8fafc;
+padding:25px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+justify-content:center;
+}
+
+.skill{
+background:#2563eb;
+color:white;
+padding:10px 20px;
+border-radius:25px;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.project{
+border:1px solid #ddd;
+padding:20px;
+border-radius:10px;
+}
+
+.contact{
+text-align:center;
+}
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Krishna Kumawat</h2>
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#experience">Experience</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Digital Marketing Executive</h1>
+<p>2+ Years of Hands-On Experience in SEO, PPC, Social Media Marketing & Lead Generation</p>
+<a href="#contact" class="btn">Hire Me</a>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<div class="about">
+<div class="card">
+<h3>Professional Summary</h3>
+<p>
+Results-driven Digital Marketing Executive with 2+ years of experience
+in SEO, content marketing, Google Ads, Meta Ads, social media strategy,
+and website optimization.
+</p>
+</div>
+
+<div class="card">
+<h3>Key Achievements</h3>
+<ul>
+<li>Increased organic traffic by 120%</li>
+<li>Managed Google Ads campaigns</li>
+<li>Generated qualified leads through SEO</li>
+<li>Improved website rankings for competitive keywords</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="services">
+<h2 class="section-title">Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>SEO Optimization</h3>
+<p>On-page, Off-page, Technical SEO</p>
+</div>
+
+<div class="card">
+<h3>Google Ads</h3>
+<p>PPC Campaign Management & Lead Generation</p>
+</div>
+
+<div class="card">
+<h3>Social Media Marketing</h3>
+<p>Meta, Instagram, LinkedIn Growth Strategies</p>
+</div>
+
+<div class="card">
+<h3>Content Marketing</h3>
+<p>Blog Strategy & Content Planning</p>
+</div>
+
+</div>
+</section>
+
+<section id="experience">
+<h2 class="section-title">Experience</h2>
+
+<div class="card">
+<h3>Digital Marketing Executive</h3>
+<p><strong>2024 - Present</strong></p>
+<p>
+Managing SEO campaigns, content strategy, social media marketing,
+Google Ads, website optimization, and analytics reporting.
+</p>
+</div>
+
+</section>
+
+<section id="projects">
+<h2 class="section-title">Case Studies</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>SEO Growth Campaign</h3>
+<p>
+Increased organic traffic by 120% within 6 months through
+keyword optimization and link-building strategy.
+</p>
+</div>
+
+<div class="project">
+<h3>Lead Generation Campaign</h3>
+<p>
+Generated high-quality leads through Google Ads and landing page optimization.
+</p>
+</div>
+
+<div class="project">
+<h3>Social Media Growth</h3>
+<p>
+Improved engagement rate through content strategy and audience targeting.
+</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Skills & Tools</h2>
+
+<div class="skills">
+<span class="skill">SEO</span>
+<span class="skill">Google Ads</span>
+<span class="skill">Meta Ads</span>
+<span class="skill">Google Analytics</span>
+<span class="skill">GA4</span>
+<span class="skill">Search Console</span>
+<span class="skill">Canva</span>
+<span class="skill">WordPress</span>
+<span class="skill">Content Marketing</span>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2 class="section-title">Contact Me</h2>
+<p>Email: your@email.com</p>
+<p>Phone: +91 XXXXX XXXXX</p>
+<p>LinkedIn: linkedin.com/in/yourprofile</p>
+</section>
+
+<footer>
+<p>© 2026 Krishna Kumawat | Digital Marketing Executive</p>
+</footer>
+
+</body>
+</html>
